@@ -42,6 +42,23 @@
   line-height: 1.45;
 }
 
+/* Printed output (bare ``` fences, which Jekyll marks language-plaintext):
+   flat and dashed so it reads differently from the code above it. */
+.demo .language-plaintext pre {
+  border: 1px dashed var(--rule-color);
+  border-left: 4px solid var(--perturb-1);
+  background: transparent;
+  box-shadow: none;
+}
+
+.demo .language-plaintext pre::before {
+  content: "output";
+  display: block;
+  margin-bottom: 4px;
+  opacity: 0.6;
+  font-size: 0.85em;
+}
+
 .demo code {
   font-family: var(--mono);
 }

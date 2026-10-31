@@ -91,10 +91,6 @@ Now nudge every position, at 101 sizes within that limit, and record how each am
 result = pt.Perturber(f, T, SIGMA, FWHM)(x_star, pt.magnitude_grid(xi_max=XI_MAX, n=101))
 ```
 
-```
-response: (100, 101, 8) (centres, magnitudes, outputs);  importance: (100, 8)
-```
-
 ## Step 4: visualise
 
 **Response-gradient maps.** For one amplitude, purple means raising the signal there raises the amplitude, and orange
