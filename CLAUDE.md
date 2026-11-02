@@ -54,7 +54,7 @@ only has `"url": "http://localhost:4000"`.
 6. **GitHub Pages limits:** Jekyll 3.10 + Liquid 4 (no `find`/`find_exp`
    filters, no Jekyll 4 features); only [approved plugins](https://pages.github.com/versions/)
    (we use none). The `github-pages` gem pins identical versions locally.
-7. **Printed URLs must keep working:** `/qr/`, `/qr1/`, `/qr2/`, the PDFs in
+7. **Printed URLs must keep working:** `/qr/`, `/qr1/`, `/qr2/`, `/qr3/`, the PDFs in
    those folders, `/perturb/perturb-c_arxiv_hook/`, `/perturb/perturb-c_2025/*`.
 8. **No `mailto:` links.** Email addresses are click-to-copy (`[addr](#copy)`
    or a card with `copy:`). The owner asked for this.
